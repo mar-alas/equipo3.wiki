@@ -1,1 +1,3 @@
-Welcome to the equipo3 wiki!
+* Funcionalidades bajo pruebas
+* Escenarios de pruebas
+* Pros & Contras de las herramientas utilizadas
