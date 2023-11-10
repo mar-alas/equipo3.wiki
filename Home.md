@@ -8,8 +8,8 @@
 ## * Escenarios de pruebas
 | Id          | Escenario de Prueba (Outline)       | Funcionalidad     | 
 |------------------------|--------------|-----------------|
-01 | TBD / El login se realiza con exito | Registro/Autenticación
-02 | TBD / El login no es exitoso por correo invalido | Registro/Autenticación
-03 | TBD / El login no es exitoso por contraseña invalida | Registro/Autenticación
+01 | Login exitoso | Registro/Autenticación
+02 | Login con password y contrasena vacia | Registro/Autenticación
+03 | Login email no registrado | Registro/Autenticación
 
 ## * Pros & Contras de las herramientas utilizadas
