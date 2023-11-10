@@ -8,9 +8,10 @@
 ## * Escenarios de pruebas
 | Id          | Escenario de Prueba (Outline)       | Funcionalidad     | 
 |------------------------|--------------|-----------------|
-01 | Login exitoso | Registro/Autenticación
-02 | Login con password y contrasena vacia | Registro/Autenticación
-03 | Login email no registrado | Registro/Autenticación
-04 | Olvidar contrasena con email no registrado | Registro/Autenticación
+01 | Login exitoso |Autenticación
+02 | Login con password y contrasena vacia | Autenticación
+03 | Login email no registrado | Autenticación
+04 | Olvidar contrasena con email no registrado | Autenticación
+05 | Creacion de un post con exito | Gestión de posts
 
 ## * Pros & Contras de las herramientas utilizadas
