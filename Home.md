@@ -6,6 +6,9 @@
 * **Gestión de Tags:** _Como usuario yo quiero gestionar mis tags para organizar el contenido de mi sitio web._
 
 ## * Escenarios de pruebas
+
+Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Kraken. El id del escenario es el mismo tanto en Cypress como en Kraken. En Cypress en la carpeta e2e se encuentra un archivo con formato Escenario{n}.cy.js por cada uno de los escenarios y para kraken en la carpeta features hay un archivo Escenario{n}.feature.txt por cada escenario y dentro del archivo main.feature cada escenario es represendado por un usuario cuyo id corresponde al escenario.
+
 | Id          | Escenario de Prueba (Outline)       |
 |------------------------|--------------|
 01 | Login con exito, creacion y validacion de un post, signout
