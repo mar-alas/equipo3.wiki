@@ -1,5 +1,7 @@
 ## * Funcionalidades bajo pruebas
-* **Autenticación en ghost:** _Como usuario yo quiero autenticarme en la aplicacion de ghost para manipular mi contenido._
+A continuación el listado de funcionalidades utilizadas en los escenarios de prueba:
+
+* **Autenticación en ghost:** _Como usuario yo quiero autenticarme en la aplicación de ghost para manipular mi contenido. 
 * **Gestión Paginas:** _Como usuario yo quiero poder gestionar las pagina de mi sitio para compartir el contenido con información importante._
 * **Gestión de miembros:** _Como usuario yo quiero poder gestionar los miembros de mi plataforma para lograr una comunidad virtual._
 * **Gestión de posts:** _Como usuario yo quiero poder gestionar los posts para publicar y actualizar el contenido regularmente._
