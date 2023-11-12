@@ -6,12 +6,24 @@
 * **Gestión de Tags:** _Como usuario yo quiero gestionar mis tags para organizar el contenido de mi sitio web._
 
 ## * Escenarios de pruebas
-| Id          | Escenario de Prueba (Outline)       | Funcionalidad     | 
-|------------------------|--------------|-----------------|
-01 | Login exitoso |Autenticación
-02 | Login con password y contrasena vacia | Autenticación
-03 | Login email no registrado | Autenticación
-04 | Olvidar contrasena con email no registrado | Autenticación
-05 | Creacion de un post con exito | Gestión de posts
+| Id          | Escenario de Prueba (Outline)       |
+|------------------------|--------------|
+01 | Login con exito, creacion y validacion de un post, signout
+02 | Login sin datos, login con email no registrado, login con exito
+03 | Login 3 veces con contrasena y correo incorrecto, olvidar contrasena, login correcto
+04 | Hacer login , crear post, crear tag,  validar post, validar tag
+05 | Creacion post programado, validar creacion programada, signout
 
 ## * Pros & Contras de las herramientas utilizadas
+## Cypress
+### Pros
+* 
+### Con
+*
+
+## Kraken
+### Pros
+* 
+### Con
+*
+
