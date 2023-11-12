@@ -32,7 +32,7 @@ Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Krake
 ## Kraken
 ### Pros
 * Implementa lenguaje BDD tipo Gherkin, es decir que los usuarios funcionales de un proyecto pueden entender mejor este tipo de códigos al ser un lenguaje más cercano al natural.
-* Es transversal a pruebas en aplicaciones web y android. Sin embargo por el momento estamos haciendo pruebas sobre ghost por lo que este pro no lo hemos evidenciado directamente.
+* Es transversal a pruebas en aplicaciones web y android. Sin embargo por el momento estamos haciendo pruebas sobre ghost que es una aplicación web por lo que este pro no lo hemos evidenciado directamente.
 * Es de código abierto y gratis.
 ### Con
 * Es una herramienta poco conocida con 4 estrellas en Github y poca documentación en internet.
