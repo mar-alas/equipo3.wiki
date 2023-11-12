@@ -13,9 +13,9 @@ Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Krake
 
 | Escenario | Autor         | Descripcion general                                     |
 |-----------|---------------|---------------------------------------------------------|
-| 1         | Maria del Mar | Hacer login y crear 1 post normal                       |
-| 2         | Maria del Mar | Hacer login con 3 intentos fallidos y al final un login exitoso |
-| 3         | Maria del Mar | Hacer login con 5 intentos fallidos y posteriormente da en olvidar contraseña |
+| 1         | Maria del Mar | Login con exito, crear y validacion de un post, signout                       |
+| 2         | Maria del Mar | Login sin datos, login con email no registrado, login con exito |
+| 3         | Maria del Mar | Hacer login con 3 intentos fallidos y posteriormente da en olvidar contraseña |
 | 4         | Maria del Mar | Hacer login, crear post, crear tag, validar post, validar tag |
 | 5         | Maria del Mar | Hacer login, crear post programado, validar creacion programada |
 | 6         | Daniel        | Crear tres posts y validar su correcta creacion         |
