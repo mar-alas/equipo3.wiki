@@ -25,5 +25,6 @@
 ### Pros
 * 
 ### Con
-* Es una herramienta poco conocida con 4 estrellas en Github y poca documentación.
+* Es una herramienta poco conocida con 4 estrellas en Github y poca documentación en internet.
+* Tiene una curva de aprendizaje bastante alta. Su instalación es compleja y requiere de acompañamiento de alguien que ya conozca la herramienta, no es suficiente con la documentación del repositorio.
 
