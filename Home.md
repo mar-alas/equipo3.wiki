@@ -17,13 +17,13 @@
 ## * Pros & Contras de las herramientas utilizadas
 ## Cypress
 ### Pros
-* 
+* Es una herramienta conocida con mas de 45 mil estrellas en Github y documentación extensiva en internet.
 ### Con
-*
+* No utiliza Gherkin, luego para implementar un patron Given When Then es necesario hacerlo a través de comentarios.
 
 ## Kraken
 ### Pros
 * 
 ### Con
-*
+* Es una herramienta poco conocida con 4 estrellas en Github y poca documentación.
 
