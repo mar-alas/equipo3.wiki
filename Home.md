@@ -11,13 +11,31 @@ A continuación el listado de funcionalidades utilizadas en los escenarios de pr
 
 Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Kraken. El id del escenario es el mismo tanto en Cypress como en Kraken. En Cypress en la carpeta e2e se encuentra un archivo con formato Escenario{n}.cy.js por cada uno de los escenarios y para kraken en la carpeta features hay un archivo Escenario{n}.feature.txt por cada escenario y dentro del archivo main.feature cada escenario es represendado por un usuario cuyo id corresponde al escenario.
 
-| Id          | Escenario de Prueba (Outline)       |
-|------------------------|--------------|
-01 | Login con exito, creacion y validacion de un post, signout
-02 | Login sin datos, login con email no registrado, login con exito
-03 | Login 3 veces con contrasena y correo incorrecto, olvidar contrasena, login correcto
-04 | Hacer login , crear post, crear tag,  validar post, validar tag
-05 | Creacion post programado, validar creacion programada, signout
+| Escenario | Autor         | Descripcion general                                     |
+|-----------|---------------|---------------------------------------------------------|
+| 1         | Maria del Mar | Hacer login y crear 1 post normal                       |
+| 2         | Maria del Mar | Hacer login con 3 intentos fallidos y al final un login exitoso |
+| 3         | Maria del Mar | Hacer login con 5 intentos fallidos y posteriormente da en olvidar contraseña |
+| 4         | Maria del Mar | Hacer login, crear post, crear tag, validar post, validar tag |
+| 5         | Maria del Mar | Hacer login, crear post programado, validar creacion programada |
+| 6         | Daniel        | Crear tres posts y validar su correcta creacion         |
+| 7         | Daniel        | Crear post, eliminarlo y validar eliminacion             |
+| 8         | Daniel        | Crear post 1, crear post 2, eliminar post 2 y validar eliminacion post 2 |
+| 9         | Daniel        | Crear post 1, crear post 2, editar post 2, validar edicion |
+| 10        | Daniel        | Crear 5 posts repetidos y validar creacion 5 posts repetidos |
+| 11        | Robert        | Hacer login y crear 1 tag normal                        |
+| 12        | Robert        | Hacer login y crear 3 tags normal y validar su correcta creacion |
+| 13        | Robert        | Hacer login, crear tag, asignarle metadatos a tag        |
+| 14        | Robert        | Hacer login, crear tag, asignarle x card                |
+| 15        | Robert        | Hacer login, crear tag, asignar facebook card, eliminar tag |
+| 16        | Jhon          | Hacer login y crear 1 pagina                            |
+| 17        | Jhon          | Hacer login y crear 1 pagina y editarla                 |
+| 18        | Jhon          | Hacer login, crear pagina, eliminar pagina              |
+| 19        | Jhon          | Hacer login, crear 3 paginas diferentes, validar creacion 3 paginas |
+| 20        | Jhon          | Hacer login, crear 3 paginas indenticas, validar creacion 3 paginas |
+
+
+
 
 ## * Pros & Contras de las herramientas utilizadas
 ## Cypress
