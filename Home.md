@@ -18,12 +18,15 @@
 ## Cypress
 ### Pros
 * Es una herramienta conocida con mas de 45 mil estrellas en Github y documentación extensiva en internet.
+* Tiene una herramienta visual para depurar y hacer seguimiento a la ejecución del código.
+* El desarrollo del código es fácil e intuitivo.
 ### Con
 * No utiliza Gherkin, luego para implementar un patron Given When Then es necesario hacerlo a través de comentarios.
 
 ## Kraken
 ### Pros
 * Implementa lenguaje BDD tipo Gherkin, es decir que los usuarios funcionales de un proyecto pueden entender mejor este tipo de códigos al ser un lenguaje más cercano al natural.
+* Es transversal a pruebas en aplicaciones web y android. Sin embargo por el momento estamos haciendo pruebas sobre ghost por lo que esté pro no lo hemos evidenciado directamente.
 ### Con
 * Es una herramienta poco conocida con 4 estrellas en Github y poca documentación en internet.
 * Tiene una curva de aprendizaje bastante alta. Su instalación es compleja y requiere de acompañamiento de alguien que ya conozca la herramienta, no es suficiente con la documentación del repositorio.
