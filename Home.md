@@ -68,4 +68,10 @@ Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Krake
 ## * Resultados Cypress
 ![image](https://github.com/mar-alas/equipo3/assets/17055234/36788e0d-c7ae-4ac8-bbfa-57e4ab00c802)
 
+## * Algunos Resultados Kraken
+
+![image](https://github.com/mar-alas/equipo3/assets/17055234/07ca522f-13f1-4636-aa11-45981d001020)
+
+
+
 
