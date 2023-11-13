@@ -72,6 +72,7 @@ Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Krake
 
 ![image](https://github.com/mar-alas/equipo3/assets/17055234/07ca522f-13f1-4636-aa11-45981d001020)
 
+<img width="626" alt="Screenshot 2023-11-12 at 6 17 33 PM" src="https://github.com/mar-alas/equipo3/assets/142242801/150894b7-8642-4ba3-8bcc-dc5509ceea0c">
 
 
 
