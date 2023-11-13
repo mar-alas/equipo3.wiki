@@ -2,10 +2,12 @@
 A continuación el listado de funcionalidades utilizadas en los escenarios de prueba:
 
 * **Autenticación en ghost:** _Como usuario yo quiero autenticarme en la aplicación de ghost para manipular mi contenido. 
-* **Gestión Paginas:** _Como usuario yo quiero poder gestionar las pagina de mi sitio para compartir el contenido con información importante._
-* **Gestión de miembros:** _Como usuario yo quiero poder gestionar los miembros de mi plataforma para lograr una comunidad virtual._
-* **Gestión de posts:** _Como usuario yo quiero poder gestionar los posts para publicar y actualizar el contenido regularmente._
-* **Gestión de Tags:** _Como usuario yo quiero gestionar mis tags para organizar el contenido de mi sitio web._
+* **Creación Paginas:** _Como usuario yo quiero poder crear las pagina de mi sitio para compartir el contenido con información importante._
+* **Edición Paginas:** _Como usuario yo quiero poder editar las pagina de mi sitio para compartir el contenido con información importante._
+* **Creación de posts:** _Como usuario yo quiero poder crear los posts para publicar y actualizar el contenido regularmente._
+* **Edición de posts:** _Como usuario yo quiero poder editar los posts para publicar y actualizar el contenido regularmente._
+* **Creación de Tags:** _Como usuario yo quiero crear mis tags para organizar el contenido de mi sitio web._
+* **Edición de Tags:** _Como usuario yo quiero editar mis tags para organizar el contenido de mi sitio web._
 
 ## * Escenarios de pruebas
 
