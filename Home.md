@@ -64,3 +64,8 @@ Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Krake
 * Solamente se puede tener un archivo .feature dado que el comando kraken-node run lee el primer archivo encontrado y no hay funcionalidad para correr en bache o independientemente varios archivos .feature. Esto implica que no hay una forma clara e intuitiva de organizar los 20 escenarios de prueba.
 * Hay errores en la aplicacion, por ejemplo el archivo properties.json no funciona como se describe en la documentación. 
 * El ultimo commit sobre la herramienta fue en abril de 2022 por lo que es una herramienta de bajo mantenimiento. Seguramente con mayores seguidores y estrellas se puede lograr una comunidad que soporte la herramienta. Esto se evidencia en los conflictos que tiene la herramienta con versiones recientes de node por ejemplo.
+
+## * Resultados Cypress
+![image](https://github.com/mar-alas/equipo3/assets/17055234/36788e0d-c7ae-4ac8-bbfa-57e4ab00c802)
+
+
