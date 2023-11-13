@@ -11,28 +11,31 @@ A continuación el listado de funcionalidades utilizadas en los escenarios de pr
 
 Cada uno de los siguientes escenarios se ejecutó tanto en Cypress como en Kraken. El id del escenario es el mismo tanto en Cypress como en Kraken. En Cypress en la carpeta e2e se encuentra un archivo con formato Escenario{n}.cy.js por cada uno de los escenarios y para kraken en la carpeta features hay un archivo Escenario{n}.feature.txt por cada escenario y dentro del archivo main.feature cada escenario es represendado por un usuario cuyo id corresponde al escenario.
 
-| Escenario | Autor         | Descripcion general                                     |
-|-----------|---------------|---------------------------------------------------------|
-| 1         | Maria del Mar | Login con exito, crear y validacion de un post, signout                       |
-| 2         | Maria del Mar | Login sin datos, login con email no registrado, login con exito |
-| 3         | Maria del Mar | Hacer login con 3 intentos fallidos y posteriormente da en olvidar contraseña |
-| 4         | Maria del Mar | Hacer login, crear post, crear tag, validar post, validar tag |
-| 5         | Maria del Mar | Hacer login, crear post programado, validar creacion programada |
-| 6         | Daniel        | Crear tres posts y validar su correcta creacion         |
-| 7         | Daniel        | Crear post, eliminarlo y validar eliminacion             |
-| 8         | Daniel        | Crear post 1, crear post 2, eliminar post 2 y validar eliminacion post 2 |
-| 9         | Daniel        | Crear post 1, crear post 2, editar post 2, validar edicion |
-| 10        | Daniel        | Crear 5 posts repetidos y validar creacion 5 posts repetidos |
-| 11        | Robert        | Hacer login y crear 1 tag normal                        |
-| 12        | Robert        | Hacer login y crear 3 tags normal y validar su correcta creacion |
-| 13        | Robert        | Hacer login, crear tag, asignarle metadatos a tag        |
-| 14        | Robert        | Hacer login, crear tag, asignarle x card                |
-| 15        | Robert        | Hacer login, crear tag, asignar facebook card, eliminar tag |
-| 16        | Jhon          | Hacer login y crear 1 pagina                            |
-| 17        | Jhon          | Hacer login y crear 1 pagina y editarla                 |
-| 18        | Jhon          | Hacer login, crear pagina, eliminar pagina              |
-| 19        | Jhon          | Hacer login, crear 3 paginas diferentes, validar creacion 3 paginas |
-| 20        | Jhon          | Hacer login, crear 3 paginas indenticas, validar creacion 3 paginas |
+# Test Scenarios
+
+| Scenario | Author       | Description                                |
+|----------|--------------|--------------------------------------------|
+| 1        | Maria del Mar | Login with success, create and validate a post, sign out |
+| 2        | Maria del Mar | Login without data, login with unregistered email, successful login |
+| 3        | Maria del Mar | Attempt login with 3 failed attempts, then use "forgot password" |
+| 4        | Maria del Mar | Login, create a post, create a tag, validate the post, validate the tag |
+| 5        | Maria del Mar | Login, create a scheduled post, validate the scheduled creation |
+| 6        | Daniel       | Create three posts and validate their correct creation |
+| 7        | Daniel       | Create a post, delete it, and validate the deletion |
+| 8        | Daniel       | Create post 1, create post 2, delete post 2, and validate the deletion of post 2 |
+| 9        | Daniel       | Create post 1, create post 2, edit post 2, and validate the edition |
+| 10       | Daniel       | Create 5 identical posts and validate the creation of 5 identical posts |
+| 11       | Robert       | Login and create 1 normal tag |
+| 12       | Robert       | Login and create 3 normal tags and validate their correct creation |
+| 13       | Robert       | Login, create a tag, assign metadata to the tag |
+| 14       | Robert       | Login, create a tag, assign an 'x' card |
+| 15       | Robert       | Login, create a tag, assign a Facebook card, and delete the tag |
+| 16       | Jhon         | Login and create 1 page |
+| 17       | Jhon         | Login and create 1 page and edit it |
+| 18       | Jhon         | Login, create a page, and delete the page |
+| 19       | Jhon         | Login, create 3 identical pages, and validate the creation of 3 pages |
+| 20       | Jhon         | Login, create 3 different pages, and validate the creation of 3 pages |
+
 
 
 
