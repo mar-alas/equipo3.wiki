@@ -1,7 +1,7 @@
 ## * Funcionalidades bajo pruebas
 A continuación el listado de funcionalidades utilizadas en los escenarios de prueba:
 
-* **Autenticación en ghost:** _Como usuario yo quiero autenticarme en la aplicación de ghost para manipular mi contenido. 
+* **Autenticación en ghost:** _Como usuario yo quiero autenticarme en la aplicación de ghost para manipular mi contenido._
 * **Creación Paginas:** _Como usuario yo quiero poder crear las pagina de mi sitio para compartir el contenido con información importante._
 * **Edición Paginas:** _Como usuario yo quiero poder editar las pagina de mi sitio para compartir el contenido con información importante._
 * **Creación de posts:** _Como usuario yo quiero poder crear los posts para publicar y actualizar el contenido regularmente._
