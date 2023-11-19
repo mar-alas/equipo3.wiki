@@ -13,6 +13,12 @@
 
 ### Contras
 * Es un poco tecnico lo que requiere conocimientos en programacion
+* Solo puede detectar cambios visuales, no puede identificar problemas de funcionalidad o rendimiento
+* Requiere una configuración inicial y creación de capturas de pantalla de referencia
+* Puede generar falsos positivos, especialmente en aplicaciones web dinámicas o con contenido que cambia frecuentemente
+* Los resultados pueden variar según el entorno de renderizado, como diferentes navegadores o dispositivos
+* Las pruebas pueden requerir mantenimiento regular para actualizar las capturas de pantalla de referencia y ajustar configuraciones
+* Puede haber una curva de aprendizaje para usuarios nuevos o para aquellos que no están familiarizados con herramientas de pruebas automatizadas
 ***
 
 ## Resemblejs
