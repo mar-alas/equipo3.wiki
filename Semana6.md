@@ -16,3 +16,11 @@
 * Se puede ignorar regiones de la imagen durante la comparación
 ### Contras
 * La funcionalidad se centra en coincidencia de pixeles
+
+# Reporte de incidencias
+
+* Iniciar sesión: https://id.atlassian.com/login
+* Use el email: pirika9264@ksyhtc.com
+* Use la clave: B-6FqmVWjJE_#Pa
+
+
