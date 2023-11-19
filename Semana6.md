@@ -26,8 +26,18 @@
 * Es una herramienta de código abierto, lo que permite a los usuarios ajustar el código si es necesario
 * La diferenciación de imágenes es flexible, se pueden ignorar colores
 * Se puede ignorar regiones de la imagen durante la comparación
+* Identifica rápidamente las diferencias visuales, superando la inspección manual.
+* Ofrece configuraciones para ajustarse a diferentes necesidades de pruebas
+* Produce imágenes de diferencias claras para revisión
+* Reduce el tiempo de las revisiones manuales al enfocarse en áreas de cambio
+
 ### Contras
 * La funcionalidad se centra en coincidencia de pixeles
+* Requiere mantener un conjunto de imágenes base actualizadas para comparar
+* El procesamiento puede ser lento para imágenes grandes o numerosas comparaciones
+* Los resultados pueden cambiar con variaciones en la resolución de las imágenes
+* Necesita configuración para evitar ruido en las comparaciones
+* No ofrece informes 
 
 # Reporte de incidencias
 
