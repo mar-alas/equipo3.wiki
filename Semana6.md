@@ -4,6 +4,12 @@
 * Es una herramienta de codigo abierto, con mantenimiento activo
 * Se pueden comparar elementos especificos seleccionando CSS
 * Se puede personalizar el panel para la comparacion visual entre las imagenes. 
+* Automatiza el proceso de comparación de capturas de pantalla, lo que ahorra tiempo y reduce el esfuerzo manual.
+* Se integra con sistemas de integración continua
+* Puede identificar incluso los cambios más pequeños que podrían pasarse por alto durante las revisiones manuales.
+* Ofrece informes detallados con imágenes  lado a lado para una fácil comparación.
+* Permite probar en múltiples resoluciones 
+* Permite realizar una personalización en la configuración de pruebas
 
 ### Contras
 * Es un poco tecnico lo que requiere conocimientos en programacion
