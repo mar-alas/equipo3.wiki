@@ -1,4 +1,4 @@
-Video Semana 6: https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/Eciq8PqeMzpEp9SSWJeYsDIBK4qfN4E2l9R1JGj6aZypKA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=ihMsnI 
+Video Semana 6: https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/Eciq8PqeMzpEp9SSWJeYsDIBK4qfN4E2l9R1JGj6aZypKA 
 
 
 ## * Funcionalidades bajo pruebas
