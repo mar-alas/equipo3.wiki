@@ -1,1 +1,7 @@
-Semana7
+# Reporte de incidencias
+Puede ver las incidencias en el siguiente link https://uniandes-miso-pruebas-automatizadas-equipo-01.atlassian.net/jira/software/projects/TSDC/boards/1?sprints=7
+
+Estas son las credenciales para la instancia de Jira donde se da seguimiento al proyecto:
+* Iniciar sesión: https://id.atlassian.com/login 
+* Use el email: [pirika9264@ksyhtc.com](mailto:pirika9264@ksyhtc.com) 
+* Use la clave: B-6FqmVWjJE_#Pa 
