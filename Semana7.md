@@ -1,6 +1,11 @@
 # Cómo generamos los 120 escenarios?
 TBD (Basarnos en el excel)
 
+# Descripción de las estrategias de pruebas
+- [Estrategia de datos a priori](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20a-priori.docx?d=wb6e6aa1cd9e94cb494b32a349b9cbe19&csf=1&web=1&e=d97kmD)
+- [Estrategia de datos pool dinamico](TBD)
+- [Estrategia de datos aleatorios](TBD)
+
 # Reporte de incidencias
 
 Las nuevas incidencias encontradas esta semana, las reportamos en el sprint Semana 7 en Jira en nuestro proyecto The Software Design Company.
