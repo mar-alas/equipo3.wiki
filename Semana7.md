@@ -1,3 +1,6 @@
+# Cómo generamos los escenarios?
+TBD (Basarnos en el excel)
+
 # Reporte de incidencias
 
 Las nuevas incidencias encontradas esta semana, las reportamos en el sprint Semana 7 en Jira en nuestro proyecto The Software Design Company.
