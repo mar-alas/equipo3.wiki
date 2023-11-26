@@ -1,5 +1,12 @@
 # Cómo generamos los 120 escenarios?
-TBD (Basarnos en el excel)
+Para generar los 120 escenarios, nos dividimos en equipos los módulos del sistema de ghost: pages, tags, post y autenticación.
+Una vez idntificados los modulos, desarrollamos un archivo donde planteamos posibles combinaciones de escenarios de cada funcionalidad del sistema.
+
+Por ejemplo, de la funcionalidad de login, planteamos varios escenarios como:
+* login con credenciales correctas desde una fuente de datos a priori.
+* login con credenciales incorrectas con datos aleatorios.
+* login con clave demasiado larga con datos de API.
+Entre otras.
 
 # Descripción de las estrategias de pruebas
 - [Estrategia de datos a priori](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20a-priori.docx?d=wb6e6aa1cd9e94cb494b32a349b9cbe19&csf=1&web=1&e=d97kmD)
