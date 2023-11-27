@@ -8,6 +8,11 @@ Por ejemplo, de la funcionalidad de login, planteamos varios escenarios como:
 * login con clave demasiado larga con datos de API.
 Entre otras.
 
+A continuación el archivo con el que hicimos el listado y seguimiento de los 120 escenarios del equipo:
+
+[Listado Escenarios Semana 7.xlsx](https://github.com/mar-alas/equipo3/files/13468944/Listado.Escenarios.Semana.7.xlsx)
+
+
 # Descripción de las estrategias de pruebas
 - [Estrategia de datos a priori](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20a-priori.docx?d=wb6e6aa1cd9e94cb494b32a349b9cbe19&csf=1&web=1&e=d97kmD)
 - [Estrategia de datos pool dinamico](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20Dinamico.docx?d=w0516b542ee9e4e61a1ad4d88f3a9bd2c&csf=1&web=1&e=PQx13q)
