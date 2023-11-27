@@ -15,9 +15,14 @@ A continuación el archivo con el que hicimos el listado y seguimiento de los 12
 En este archivo va a encontrar tambien los escenarios que identificamos que fallaron debido a que corresponden a una incidencia. Estas incidencias fueron reportadas en Jira como se indica mas adelante.
 
 # Descripción de las estrategias de pruebas
-- [Estrategia de datos a priori](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20a-priori.docx?d=wb6e6aa1cd9e94cb494b32a349b9cbe19&csf=1&web=1&e=d97kmD)
-- [Estrategia de datos pool dinamico](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20Dinamico.docx?d=w0516b542ee9e4e61a1ad4d88f3a9bd2c&csf=1&web=1&e=PQx13q)
-- [Estrategia de datos aleatorios](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20aleatoria.docx?d=w7940edfdbb1c44deb8646e2c1d73cad4&csf=1&web=1&e=SygPjs) 
+- [Estrategia de datos a priori Link onedrive](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20a-priori.docx?d=wb6e6aa1cd9e94cb494b32a349b9cbe19&csf=1&web=1&e=d97kmD)
+- [Estrategia de datos pool dinamico Link onedrive](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20Pool%20Dinamico.docx?d=w0516b542ee9e4e61a1ad4d88f3a9bd2c&csf=1&web=1&e=PQx13q)
+- [Estrategia de datos aleatorios Link onedrive](https://uniandes-my.sharepoint.com/:w:/r/personal/j_puentesn_uniandes_edu_co/Documents/Pruebas%20automatizadas%20de%20software%20-%20Carpeta%20central%20del%20equipo/Proyecto%20Semana%207/Estrategia%20aleatoria.docx?d=w7940edfdbb1c44deb8646e2c1d73cad4&csf=1&web=1&e=SygPjs) 
+- [Estrategia aleatoria.docx](https://github.com/mar-alas/equipo3/files/13468956/Estrategia.aleatoria.docx)
+- [Estrategia Pool a-priori.docx](https://github.com/mar-alas/equipo3/files/13468957/Estrategia.Pool.a-priori.docx)
+- [Estrategia Pool Dinamico.docx](https://github.com/mar-alas/equipo3/files/13468961/Estrategia.Pool.Dinamico.docx)
+
+
 
 # Reporte de incidencias
 
