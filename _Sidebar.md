@@ -1,3 +1,3 @@
-- [Semana7](Semana7)
-- [Semana5](Home)
+- [Semana5](Semana5)
+- [Semana7](Home)
 - [Semana6](Semana6)
